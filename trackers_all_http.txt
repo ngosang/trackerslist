@@ -6,13 +6,13 @@ http://tracker.qu.ax:6969/announce
 
 http://tracker2.dler.org:80/announce
 
-http://tracker.dler.com:6969/announce
-
 http://tracker.dler.org:6969/announce
 
-http://tracker.edkj.club:6969/announce
+http://tracker.dler.com:6969/announce
 
 http://tracker.renfei.net:8080/announce
+
+http://tracker.edkj.club:6969/announce
 
 http://t.overflow.biz:6969/announce
 
