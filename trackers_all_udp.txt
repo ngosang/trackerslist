@@ -14,19 +14,23 @@ udp://tracker.qu.ax:6969/announce
 
 udp://tracker-udp.gbitt.info:80/announce
 
-udp://tracker.bittor.pw:1337/announce
-
-udp://tracker.corpscorp.online:80/announce
+udp://tracker.theoks.net:6969/announce
 
 udp://tracker.startwork.cv:1337/announce
 
-udp://tracker.dler.org:6969/announce
+udp://tracker.corpscorp.online:80/announce
+
+udp://tracker.bittor.pw:1337/announce
 
 udp://tracker2.dler.org:80/announce
+
+udp://tracker.dler.org:6969/announce
 
 udp://retracker01-msk-virt.corbina.net:80/announce
 
 udp://explodie.org:6969/announce
+
+udp://tracker.tryhackx.org:6969/announce
 
 udp://tracker.t-rb.org:6969/announce
 
@@ -34,7 +38,7 @@ udp://tracker.ixuexi.click:6969/announce
 
 udp://tracker.edkj.club:6969/announce
 
-udp://tracker.tryhackx.org:6969/announce
+udp://tracker.ducks.party:1984/announce
 
 udp://tracker.peerfect.org:6969/announce
 
@@ -42,11 +46,7 @@ udp://tracker.opentrackr.com:6969/announce
 
 udp://tracker.ilibr.org:6969/announce
 
-udp://tracker.farted.net:6969/announce
-
 udp://mail.segso.net:6969/announce
-
-udp://tracker.ducks.party:1984/announce
 
 udp://tracker.nyaa.vc:6969/announce
 
@@ -54,29 +54,27 @@ udp://tracker.gmi.gd:6969/announce
 
 udp://t.overflow.biz:6969/announce
 
-udp://tracker.wildkat.net:6969/announce
-
 udp://evan.im:6969/announce
+
+udp://tracker.wildkat.net:6969/announce
 
 udp://tracker.004430.xyz:1337/announce
 
+udp://tracker.skynetcloud.site:6969/announce
+
 udp://tracker.fnix.net:6969/announce
 
-udp://tracker.filemail.com:6969/announce
-
 udp://tr4ck3r.duckdns.org:6969/announce
-
-udp://seedpeer.net:6969/announce
-
-udp://open.ftorrent.com:443/announce
 
 udp://ns575949.ip-51-222-82.net:6969/announce
 
 udp://martin-gebhardt.eu:25/announce
 
-udp://tracker.skynetcloud.site:6969/announce
+udp://tracker.filemail.com:6969/announce
 
-udp://tracker.23794.top:6969/announce
+udp://seedpeer.net:6969/announce
+
+udp://open.ftorrent.com:443/announce
 
 udp://admin.52ywp.com:6969/announce
 
@@ -86,8 +84,6 @@ udp://tracker.okade.pro:1337/announce
 
 udp://tracker.nyaa.net:6969/announce
 
-udp://tracker.k.vu:6969/announce
-
 udp://tracker.evergarden.uk:1914/announce
 
 udp://tracker.cn.nyaa.net:6969/announce
@@ -95,8 +91,6 @@ udp://tracker.cn.nyaa.net:6969/announce
 udp://tracker.bunk.im:6969/announce
 
 udp://tr3.ysagin.top:2715/announce
-
-udp://tr.btube3.com:2010/announce
 
 udp://opentracker.lain.moscow:6969/announce
 
