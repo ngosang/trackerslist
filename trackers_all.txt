@@ -1,6 +1,6 @@
-udp://tracker.opentrackr.org:1337/announce
-
 udp://open.stealth.si:80/announce
+
+udp://tracker.opentrackr.org:1337/announce
 
 http://tracker.opentrackr.org:1337/announce
 
@@ -20,11 +20,9 @@ http://tracker.qu.ax:6969/announce
 
 udp://tracker-udp.gbitt.info:80/announce
 
-udp://tracker.theoks.net:6969/announce
+udp://tracker.corpscorp.online:80/announce
 
 udp://tracker.startwork.cv:1337/announce
-
-udp://tracker.corpscorp.online:80/announce
 
 udp://tracker.bittor.pw:1337/announce
 
@@ -32,13 +30,11 @@ udp://tracker2.dler.org:80/announce
 
 http://tracker2.dler.org:80/announce
 
+http://tracker.dler.org:6969/announce
+
 http://tracker.dler.com:6969/announce
 
 udp://tracker.dler.org:6969/announce
-
-http://tracker.dler.org:6969/announce
-
-udp://retracker01-msk-virt.corbina.net:80/announce
 
 udp://explodie.org:6969/announce
 
@@ -68,17 +64,23 @@ udp://tracker.ilibr.org:6969/announce
 
 udp://mail.segso.net:6969/announce
 
-http://tracker.renfei.net:8080/announce
-
 udp://tracker.nyaa.vc:6969/announce
 
+http://tracker.renfei.net:8080/announce
+
 udp://tracker.gmi.gd:6969/announce
+
+udp://retracker01-msk-virt.corbina.net:80/announce
 
 https://tracker.pmman.tech:443/announce
 
 https://ht.therarbg.to:443/announce
 
+udp://tracker.flatuslifir.is:6969/announce
+
 udp://t.overflow.biz:6969/announce
+
+udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
 
 http://t.overflow.biz:6969/announce
 
@@ -86,11 +88,23 @@ udp://evan.im:6969/announce
 
 udp://tracker.wildkat.net:6969/announce
 
+udp://tr4ck3r.duckdns.org:6969/announce
+
 udp://tracker.004430.xyz:1337/announce
+
+udp://ns575949.ip-51-222-82.net:6969/announce
+
+udp://martin-gebhardt.eu:25/announce
 
 https://tracker.nekomi.cn:443/announce
 
+https://tracker.7471.top:443/announce
+
 https://004430.xyz:443/announce
+
+http://tracker.mywaifu.best:6969/announce
+
+http://tracker.dhitechnical.com:6969/announce
 
 http://004430.xyz:80/announce
 
@@ -98,37 +112,23 @@ udp://tracker.skynetcloud.site:6969/announce
 
 udp://tracker.fnix.net:6969/announce
 
-udp://tr4ck3r.duckdns.org:6969/announce
-
-udp://ns575949.ip-51-222-82.net:6969/announce
-
-udp://martin-gebhardt.eu:25/announce
-
-https://tr.nyacat.pw:443/announce
-
-http://tr.nyacat.pw:80/announce
-
 udp://tracker.filemail.com:6969/announce
 
 udp://seedpeer.net:6969/announce
 
 udp://open.ftorrent.com:443/announce
 
-https://tracker.gcrenwp.top:443/announce
-
-https://tracker.7471.top:443/announce
-
-http://tracker.mywaifu.best:6969/announce
-
-http://tracker.dhitechnical.com:6969/announce
-
-http://tracker.bittor.pw:1337/announce
-
 udp://admin.52ywp.com:6969/announce
 
-https://tracker.foreverpirates.co:443/announce
+https://tracker.gcrenwp.top:443/announce
+
+https://tr.nyacat.pw:443/announce
 
 https://open.ftorrent.com:443/announce
+
+http://tr.nyacat.pw:80/announce
+
+https://tracker.foreverpirates.co:443/announce
 
 http://tracker.23794.top:6969/announce
 
@@ -146,7 +146,7 @@ udp://tracker.bunk.im:6969/announce
 
 udp://tr3.ysagin.top:2715/announce
 
-udp://opentracker.lain.moscow:6969/announce
+udp://tr.btube3.com:2010/announce
 
 udp://kolankoalastree.newtrackon.co.nz:1337/announce
 
@@ -158,7 +158,7 @@ http://tracker.okade.pro:1337/announce
 
 http://tr.highstar.shop:80/announce
 
-http://opentracker.lain.moscow:6969/announce
+http://1337.abcvg.info:80/announce
 
 udp://whybother.torrentonline.cc:42069/announce
 
@@ -175,6 +175,4 @@ udp://archive.torrentonline.cc:42069/announce
 https://tycho.sytes.net:443/announce
 
 https://t.213891.xyz:443/announce
-
-http://1337.abcvg.info:80/announce
 
