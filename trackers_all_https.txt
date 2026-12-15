@@ -26,5 +26,9 @@ https://tracker.linvk.com:443/announce
 
 https://tracker.foreverpirates.co:443/announce
 
+https://edgev.duckdns.org:443/announce
+
+https://tycho.sytes.net:443/announce
+
 https://t.213891.xyz:443/announce
 
