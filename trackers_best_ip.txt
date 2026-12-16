@@ -2,7 +2,7 @@ udp://93.158.213.92:1337/announce
 
 udp://151.242.104.187:80/announce
 
-udp://91.216.110.53:451/announce
+udp://89.234.156.205:451/announce
 
 udp://185.121.168.96:1337/announce
 
@@ -16,11 +16,11 @@ udp://34.66.57.33:80/announce
 
 udp://34.66.57.33:1337/announce
 
-udp://211.75.205.188:80/announce
+http://211.75.205.188:80/announce
 
-http://211.75.205.187:6969/announce
+udp://211.75.205.188:6969/announce
 
-udp://211.75.205.187:6969/announce
+http://211.75.205.188:6969/announce
 
 udp://23.157.120.14:6969/announce
 
