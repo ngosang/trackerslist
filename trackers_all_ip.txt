@@ -1,14 +1,14 @@
-udp://93.158.213.92:1337/announce
-
 udp://151.242.104.187:80/announce
 
 http://93.158.213.92:1337/announce
 
-udp://89.234.156.205:451/announce
+udp://93.158.213.92:1337/announce
 
-udp://185.121.168.96:1337/announce
+udp://91.216.110.53:451/announce
 
 udp://138.186.10.167:1337/announce
+
+udp://185.121.168.96:1337/announce
 
 http://138.186.10.167:1337/announce
 
@@ -16,9 +16,9 @@ udp://43.250.54.126:6969/announce
 
 http://43.250.54.126:6969/announce
 
-udp://109.201.134.183:80/announce
-
 udp://34.66.57.33:80/announce
+
+udp://109.201.134.183:80/announce
 
 udp://34.66.57.33:1337/announce
 
@@ -26,9 +26,9 @@ http://211.75.205.188:80/announce
 
 udp://211.75.205.188:80/announce
 
-udp://211.75.205.188:6969/announce
+udp://211.75.210.221:6969/announce
 
-http://211.75.205.188:6969/announce
+http://211.75.210.221:6969/announce
 
 udp://23.157.120.14:6969/announce
 
@@ -48,27 +48,29 @@ udp://65.109.28.33:6969/announce
 
 udp://135.125.198.235:1984/announce
 
-udp://54.36.179.216:6969/announce
-
 udp://45.137.199.107:6969/announce
 
 udp://209.141.59.25:6969/announce
 
 udp://83.102.180.21:80/announce
 
-udp://179.118.133.24:6969/announce
-
 udp://193.218.118.90:1337/announce
+
+udp://45.134.88.121:6969/announce
+
+udp://179.118.133.24:6969/announce
 
 http://179.118.133.24:6969/announce
 
-udp://74.119.149.136:6969/announce
-
 udp://164.152.110.70:6969/announce
+
+udp://74.119.149.136:6969/announce
 
 udp://23.94.174.203:1337/announce
 
 udp://192.99.100.68:6969/announce
+
+udp://51.222.82.36:6969/announce
 
 udp://185.87.45.163:6969/announce
 
@@ -78,7 +80,7 @@ udp://52.58.128.163:6969/announce
 
 udp://184.174.97.26:6969/announce
 
-udp://51.222.82.36:6969/announce
+udp://149.106.106.25:443/announce
 
 udp://185.216.179.62:25/announce
 
@@ -86,17 +88,17 @@ http://185.126.65.92:6969/announce
 
 http://140.235.237.23:6969/announce
 
-http://34.66.57.33:1337/announce
-
-udp://149.106.106.25:443/announce
+udp://123.245.62.58:6969/announce
 
 udp://60.172.236.18:6969/announce
+
+http://123.245.62.58:6969/announce
 
 udp://135.126.26.82:6969/announce
 
 udp://178.239.19.29:80/announce
 
-udp://190.22.53.145:1337/announce
+udp://190.22.56.137:1337/announce
 
 udp://31.59.141.120:6969/announce
 
@@ -108,17 +110,11 @@ udp://89.149.242.167:6969/announce
 
 udp://38.180.157.12:2715/announce
 
-udp://74.81.245.60:2010/announce
-
 udp://46.188.15.49:6969/announce
 
 udp://160.30.240.158:1337/announce
 
-udp://221.153.216.56:8081/announce
-
-http://190.22.53.145:1337/announce
-
-http://123.245.62.40:6969/announce
+http://190.22.56.137:1337/announce
 
 http://46.188.15.49:6969/announce
 
