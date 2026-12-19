@@ -1,6 +1,6 @@
-udp://tracker.opentrackr.org:1337/announce
-
 udp://open.stealth.si:80/announce
+
+udp://tracker.opentrackr.org:1337/announce
 
 udp://tracker.torrent.eu.org:451/announce
 
@@ -18,9 +18,9 @@ udp://tracker.theoks.net:6969/announce
 
 udp://tracker.corpscorp.online:80/announce
 
-udp://tracker.bittor.pw:1337/announce
-
 udp://tracker.startwork.cv:1337/announce
+
+udp://tracker.bittor.pw:1337/announce
 
 udp://tracker.dler.org:6969/announce
 
@@ -44,21 +44,25 @@ udp://tracker.ilibr.org:6969/announce
 
 udp://mail.segso.net:6969/announce
 
-udp://retracker01-msk-virt.corbina.net:80/announce
-
 udp://tracker.ducks.party:1984/announce
 
 udp://tracker.nyaa.vc:6969/announce
 
 udp://tracker.gmi.gd:6969/announce
 
+udp://retracker01-msk-virt.corbina.net:80/announce
+
+udp://tracker.flatuslifir.is:6969/announce
+
 udp://t.overflow.biz:6969/announce
 
 udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
 
-udp://tracker.wildkat.net:6969/announce
+udp://tracker.iperson.xyz:6969/announce
 
 udp://evan.im:6969/announce
+
+udp://tracker.wildkat.net:6969/announce
 
 udp://tracker.004430.xyz:1337/announce
 
@@ -67,8 +71,6 @@ udp://tr4ck3r.duckdns.org:6969/announce
 udp://tracker.skynetcloud.site:6969/announce
 
 udp://tracker.fnix.net:6969/announce
-
-udp://tracker.filemail.com:6969/announce
 
 udp://seedpeer.net:6969/announce
 
@@ -90,8 +92,6 @@ udp://tracker.evergarden.uk:1914/announce
 
 udp://tracker.cn.nyaa.net:6969/announce
 
-udp://tracker.23794.top:6969/announce
-
 udp://opentracker.lain.moscow:6969/announce
 
 udp://kolankoalastree.newtrackon.co.nz:1337/announce
@@ -104,11 +104,11 @@ udp://tracker.playground.ru:6969/announce
 
 udp://tracker.bunk.im:6969/announce
 
+udp://tr3.ysagin.top:2715/announce
+
 udp://t2.itrus.su:1212/announce
 
 udp://t1.itrus.su:1212/announce
 
 udp://ipv4announce.sktorrent.eu:6969/announce
-
-udp://archive.torrentonline.cc:42069/announce
 
