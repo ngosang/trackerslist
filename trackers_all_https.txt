@@ -20,5 +20,7 @@ https://tracker.foreverpirates.co:443/announce
 
 https://tr.nyacat.pw:443/announce
 
+https://edgev.duckdns.org:443/announce
+
 https://t.213891.xyz:443/announce
 
