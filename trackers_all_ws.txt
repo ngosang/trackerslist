@@ -4,3 +4,4 @@ wss://tracker.openwebtorrent.com:443
 
 wss://open.ftorrent.com:443
 
+wss://ws.opentrackr.com:443
