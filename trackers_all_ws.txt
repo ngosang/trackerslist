@@ -1,7 +1,8 @@
 wss://tracker.webtorrent.dev:443
 
-wss://ws.opentrackr.com:443
+wss://webtorrent.opentrackr.com:443/announce
 
 wss://tracker.openwebtorrent.com:443
 
 wss://open.ftorrent.com:443
+
